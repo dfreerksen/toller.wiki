@@ -4,7 +4,7 @@
 ?filters[published_at]=1776-07-04 03:41:18
 ?filters[published_on]=1776-07-04 03:41:18
 ?filters[published_after]=1776-07-04
-?filters[published_at]=[1775-11-10 00:00:00, 1776-07-04 23:59:59] # Array
+?filters[published_at]=[1775-11-10 15:41:18, 1776-07-04 03:41:18] # Array
 ?filters[published_at]=1775-11-10..1776-07-04 # Inclusive range
 ?filters[published_at]=1775-11-10...1776-07-04 # Exclusive range
 ```
