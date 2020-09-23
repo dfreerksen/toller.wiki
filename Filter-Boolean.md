@@ -1,5 +1,7 @@
 ## Request
 
+Values `1`, `t`, `true`, `y` and `yes` will be seen as truthy values. All other values will be seen as falsey values.
+
 ```
 ?filters[visible]=1
 ?filters[is_visible]=1
