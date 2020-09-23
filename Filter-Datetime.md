@@ -25,7 +25,7 @@ class PostsController < ApplicationController
   filter_on :published_after type: :scope, scope_name: :filter_on_published_after
 
   def index
-    render json: filtrate(Post.all)
+    render json: retrieve(Post.all)
   end
 end
 ```
