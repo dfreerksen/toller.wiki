@@ -9,7 +9,7 @@ class PostsController < ApplicationController
   filter_on :filter_on_not_deleted, type: :scope, default: true
 
   def index
-    render json: filtrate(Post.all)
+    render json: retrieve(Post.all)
   end
 end
 ```
