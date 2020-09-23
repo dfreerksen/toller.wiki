@@ -12,7 +12,7 @@
 class PostsController < ApplicationController
   include Toller
 
-  # Model scope is not needed when filter on a field name
+  # Model scope is not needed when filtering on a field name
   filter_on :visible, type: :boolean
 
   # Used when aliasing a field name. Useful when you have a particularly ugly field name and you want to clean it up a little
