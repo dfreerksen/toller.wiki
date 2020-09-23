@@ -1,4 +1,4 @@
-Specify sort order of record.
+Specify sort order of records.
 
 Multiple sort orders can be specified as `?sort=-published_at,id` which would first sort descending by the publication date and then ascending by the id.
 
