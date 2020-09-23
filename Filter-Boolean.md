@@ -24,7 +24,7 @@ class PostsController < ApplicationController
   filter_on :visibility type: :scope, scope_name: :filter_on_visibility
 
   def index
-    render json: filtrate(Post.all)
+    render json: retrieve(Post.all)
   end
 end
 ```
