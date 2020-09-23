@@ -25,7 +25,7 @@ class PostsController < ApplicationController
   filter_on :positioned type: :scope, scope_name: :filter_on_positioned
 
   def index
-    render json: filtrate(Post.all)
+    render json: retrieve(Post.all)
   end
 end
 ```
