@@ -4,6 +4,9 @@
 ?filters[position]=1
 ?filters[with_position]=1
 ?filters[positioned]=1
+?filters[position]=[1,2,4] # Array
+?filters[position]=1..3 # Inclusive range
+?filters[position]=1...3 # Exclusive range
 ```
 
 ## Controller
