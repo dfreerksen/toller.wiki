@@ -31,7 +31,7 @@ end
 
 ```
 class Post < ApplicationRecord
-  # Needed only when a filter specifies this is needed
+  # Needed only when a filter specifies a scope is needed
   scope :filter_on_title_contains, ->(value) { where('title LIKE ?', "%#{value}%") }
 end
 ```
