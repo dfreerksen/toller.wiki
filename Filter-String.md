@@ -22,7 +22,7 @@ class PostsController < ApplicationController
   filter_on :title_contains type: :scope, scope_name: :filter_on_title_contains
 
   def index
-    render json: filtrate(Post.all)
+    render json: retrieve(Post.all)
   end
 end
 ```
