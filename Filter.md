@@ -1,6 +1,6 @@
 Specify filtering of records.
 
-Multiple sort orders can be specified as `?filters[foo]=bar&filters[bat]=baz`.
+Multiple filters can be specified as `?filters[foo]=bar&filters[bat]=baz`.
 
 ## Filter Types
 
