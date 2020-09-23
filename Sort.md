@@ -1,3 +1,17 @@
+Specify sort order of record.
+
+Multiple sort orders can be specified as `?sort=-published_at,id` which would first sort descending by the publication date and then ascending by the id.
+
+## Sort Types
+
+* integer - Sort on an integer column
+* string - Sort on a string column
+* text - Sort on a text column
+* date - Sort on a date column
+* time - Sort on a time column
+* datetime - Sort on a datetime column
+* scope - Sort on an ActiveRecord scope
+
 ## Request
 
 ```
@@ -19,7 +33,7 @@ class PostsController < ApplicationController
   sort_on :position, type: :integer
 
   # Used when aliasing a field name. Useful when you have a particularly ugly field name and you want to clean it up a little
-  sort_on :positioning, type: :boolean, field: :position
+  sort_on :positioning, type: :integer, field: :position
 
   # Used when you want to do something a bit more complex with the filtering. If `scope_name` is not provided, the scope name would be assumed to be `positioned`
   filter_on :positioned type: :scope, scope_name: :sort_on_positioned
