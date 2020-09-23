@@ -16,10 +16,10 @@ class PostsController < ApplicationController
   include Toller
 
   # Model scope is not needed when filtering on a field name
-  filter_on :published_at, type: :integer
+  filter_on :published_at, type: :datetime
 
   # Used when aliasing a field name. Useful when you have a particularly ugly field name and you want to clean it up a little
-  filter_on :published_on, type: :integer, field: :published_at
+  filter_on :published_on, type: :datetime, field: :published_at
 
   # Used when you want to do something a bit more complex with the filtering. If `scope_name` is not provided, the scope name would be assumed to be `published_after`
   filter_on :published_after type: :scope, scope_name: :filter_on_published_after
