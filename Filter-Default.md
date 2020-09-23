@@ -18,6 +18,7 @@ end
 
 ```
 class Post < ApplicationRecord
-  scope :filter_on_not_deleted, -> { where(deleted_at: nil) }
+  # A value is always passed to the scope. Since there are no filters, the value is always `nil`.
+  scope :filter_on_not_deleted, ->(_value) { where(deleted_at: nil) }
 end
 ```
