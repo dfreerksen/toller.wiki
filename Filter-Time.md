@@ -1,0 +1,1 @@
+Same concept as filtering with datetime. See [Filter Datetime](./Filter-Datetime)
