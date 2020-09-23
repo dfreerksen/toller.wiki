@@ -1,0 +1,1 @@
+Same concept as filtering with string. See [Filter String](./Filter-String)
