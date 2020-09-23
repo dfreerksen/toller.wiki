@@ -10,7 +10,7 @@ class PostsController < ApplicationController
   sort_on :id, type: :integer, default: true
 
   def index
-    render json: filtrate(Post.all)
+    render json: retrieve(Post.all)
   end
 end
 ```
