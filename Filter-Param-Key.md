@@ -1,11 +1,5 @@
 The default parameter key for filters is `filters`. If this needs to be modified for some reason, this can be done per controller.
 
-## Request
-
-```
-?filtrations[visible]=1
-```
-
 ## Controller
 
 ```
@@ -23,4 +17,10 @@ class PostsController < ApplicationController
     :filtrations
   end
 end
+```
+
+## Request
+
+```
+?filtrations[visible]=1
 ```
