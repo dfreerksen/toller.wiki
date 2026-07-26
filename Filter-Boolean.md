@@ -35,5 +35,10 @@ end
 class Post < ApplicationRecord
   # Needed only when a filter specifies this is needed
   scope :filter_on_visibility, ->(value) { where(visible: %w[1 t true y yes].include?(value)) }
+
+  # or
+
+  # Let Toller check for a truthy value
+  scope :filter_on_visibility, ->(value) { where(visible: Toller.truthy(value) }
 end
 ```
