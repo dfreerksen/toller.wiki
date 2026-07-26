@@ -23,6 +23,12 @@ Multiple sort orders can be specified as `?sort=-published_at,id` which would fi
 ?sort=-positioned # descending
 ```
 
+Sorting can also be chained
+
+```
+?sort=updated_at,-positioned # `updated_at` ascending then, position descending
+```
+
 ## Controller
 
 ```
